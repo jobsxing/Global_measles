@@ -120,6 +120,6 @@ make_month_plot <- function(df_month_norm, pal_named,
 
 df_month_norm <- process_cluster(sky3, pal_named)
 
-p1 <- make_month_plot(df3_month_norm, pal_named,
+p1 <- make_month_plot(df_month_norm, pal_named,
                       show_legend = FALSE, show_xtext = TRUE,
                       panel_title = "Genotype D")
